@@ -1,78 +1,96 @@
-### Hi, I'm Yi Yu 👋
+## Yi Yu
 
-NYU Stern, B.S. Business and Political Economy (class of 2029).
-**I build AI products, and I write research notes on quantum information.**
+NYU Stern, B.S. Business and Political Economy, class of 2029.
 
-I own the ideas, product and pricing decisions, and go-to-market. AI tools (Claude Code, Codex, Kimi) do the engineering and are
-used heavily in the research; each research repository says how. Every number below comes from the linked project, which
-also gives its method and limits.
+I work on **open problems in quantum information and mathematics**, and I build **AI products** that people can use today.
+AI tools (Claude Code, Codex, Kimi and others) do much of the engineering and help with the research; each repository says how.
 
-两条线：AI 产品，以及量子信息方向的研究笔记。想法、产品、定价和商业化由我负责；工程由 AI 工具完成，研究也大量使用 AI，各研究仓库写明了具体用法。
+在纽约大学 Stern 读商业与政治经济。研究量子信息和数学里的开放问题，也做能直接用的 AI 产品。
 
-**在中国大陆访问：[yingzhilu.cn/portfolio](https://yingzhilu.cn/portfolio/)** · [ORCID](https://orcid.org/0009-0001-9192-1416)
+[Portfolio](https://yingzhilu.cn/portfolio/) · [ORCID](https://orcid.org/0009-0001-9192-1416)
 
-#### 现在就能试 · Live now
+<br>
 
-| [映知录](https://yingzhilu.cn): paste a Bilibili or YouTube link, get timestamped notes ([a real note](https://yingzhilu.cn/s/cFQ9Ak69fOD1WyqDgdtKbxkPv-_fT7eC)) | [Pramana](https://pramana.yingzhilu.cn): answers only from your course, every sentence cited |
+### Research
+
+Papers with the code, certificates and checks needed to verify them. **None of this has been peer reviewed yet**; every README says what is proved and what is not.
+
+**Quantum information**
+
+- [Open research notes 2026](https://github.com/yy5652-hash/open-research-notes-2026): 27 notes on entanglement, quantum channels, linear optics and magic, each with a DOI
+- [Photon-distillation heralding conjectures](https://github.com/yy5652-hash/photon-distillation-heralding-conjectures): proof of Conjectures III.14 and III.15 of Saied, Marshall, Anand and Rieffel
+- [Fourier photon distillation](https://github.com/yy5652-hash/fourier-photon-distillation): logarithmic crossover and optimal block size
+- [Biphoton heralding law](https://github.com/yy5652-hash/biphoton-heralding-law): exact heralding law for flat two-photon states from single photons
+- [Emitter CNOTs for seven-photon graph states](https://github.com/yy5652-hash/emitter-cnot-seven-photon-graph-states): four emitter–emitter CNOTs for two seven-photon graph states
+- [Spin precession monotonicity](https://github.com/yy5652-hash/spin-precession-monotonicity): strict monotonicity of spin precession scores (Zaw–Scarani conjecture)
+- [Stabilizer alignment on two qubits](https://github.com/yy5652-hash/stabilizer-alignment-two-qubits): two-qubit stabilizer alignment and additivity of boundary Rényi magic
+- [Husimi majorisation for SU(3) and SO(n)](https://github.com/yy5652-hash/husimi-majorisation-su3-son): Lieb–Solovej majorisation for the SU(3) adjoint and SO(n) vector representations
+- [RGB4 triangle-local interval](https://github.com/yy5652-hash/rgb4-triangle-local-interval): an exactly verified triangle-local model inside the conjectured nonlocal range
+- [Replica transfer spectrum](https://github.com/yy5652-hash/replica-transfer-spectrum): second and third eigenvalues for sequentially generated random tensor networks
+- [MPS projectors at every support size](https://github.com/yy5652-hash/mps-projectors-all-k) and [weak filters for PEPS](https://github.com/yy5652-hash/peps-weak-filter-gaussian-approximation): local approximation of injective tensor-network projectors
+
+**Number theory**
+
+- [Chen's 1+2](https://github.com/yy5652-hash/chen-1plus2-grh): a proof for every even N ≥ 4 using the announced Lean proof of GRH, and a proof for log N ≥ 200 under GRH
+- [chen200-lean](https://github.com/yy5652-hash/chen200-lean): Lean 4 proof that every even N with log N ≥ 200 is a prime plus a prime or a product of two distinct primes (uses the published Lean proof of GRH)
+- [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes, and Chen primes for every even shift
+- [Small quadratic residues under GRH](https://github.com/yy5652-hash/small-quadratic-residues-grh): small prime quadratic residues and non-residues, with programs and certificates
+
+**Geometry**
+
+- [Minimal hypersurfaces of the five-sphere](https://github.com/yy5652-hash/minimal-hypersurfaces-s5) with constant scalar curvature, and a [uniform gap S > 200n/123](https://github.com/yy5652-hash/uniform-gap-minimal-hypersurfaces) for complete minimal hypersurfaces of spheres; with certificates and checkers
+
+<br>
+
+### Open problem platforms
+
+- **[Tachyon Atlas 快子图谱](https://yy5652-hash.github.io/tachyon-atlas/)** ([code](https://github.com/yy5652-hash/tachyon-atlas)): open problems in physics, each with a stated check. A result counts when the check passes (Lean, certified computation, or named review), not when someone claims it.
+- **[Math Conjecture Factory](https://yy5652-hash.github.io/math-conjecture-factory/)** ([code](https://github.com/yy5652-hash/math-conjecture-factory)): AI-assisted attempts at open math problems, reported as they are, including what failed.
+
+<br>
+
+### Products
+
+| [映知录](https://yingzhilu.cn): one link in, one video understood | [Pramana](https://pramana.yingzhilu.cn): answers only from your course |
 |---|---|
-| <a href="https://yingzhilu.cn/s/cFQ9Ak69fOD1WyqDgdtKbxkPv-_fT7eC"><img src="assets/yingzhilu-note.jpg" alt="A 映知录 note generated by Kimi K2.6"></a> | <a href="https://pramana.yingzhilu.cn"><img src="assets/pramana-chat.jpg" alt="Pramana answering in Chinese with page citations"></a> |
+| <a href="https://yingzhilu.cn/s/cFQ9Ak69fOD1WyqDgdtKbxkPv-_fT7eC"><img src="assets/yingzhilu-note.jpg" alt="A 映知录 note with chapters and timestamps"></a> | <a href="https://pramana.yingzhilu.cn"><img src="assets/pramana-chat.jpg" alt="Pramana answering with page citations"></a> |
 
-#### Products
+- **[Takeable](https://takeable.yingzhilu.cn/?lang=en)** ([code](https://github.com/yy5652-hash/takeable) · [film](https://youtu.be/2Od-VNBFFWQ)): which NYU online or blended courses you can actually take from where you will be, with the reasons and the credit rules behind each verdict
+- **[映知录 Yingzhilu](https://yingzhilu.cn)** ([about](https://github.com/yy5652-hash/yingzhilu)): paste a Bilibili or YouTube link, get chapters, a timestamped summary and answers from the video itself; web, WeChat mini-program, iOS and Android
+- **[Pramana](https://pramana.yingzhilu.cn)** ([code](https://github.com/yy5652-hash/pramana) · [film](https://youtu.be/63be_42pV3k)): a study companion that cites the page, slide or second; RAGAS faithfulness 0.96, and it declined 14 of 14 off-course questions
+- **[Penumbra](https://yy5652-hash.github.io/penumbra/)** ([code](https://github.com/yy5652-hash/penumbra)): calibrated day-ahead solar forecasts, scored in public next to Belgium's grid operator
+- **[Syllabus → Term](https://pramana.yingzhilu.cn/term/)** ([code](https://github.com/yy5652-hash/syllabus-term)): reads a syllabus on your device and asks the cloud only when a check fails
 
-| Project | What it does | Evidence |
-|---|---|---|
-| [**映知录 Yingzhilu**](https://github.com/yy5652-hash/yingzhilu) · [**try it**](https://yingzhilu.cn) | One link in, one video understood: chapters, a timestamped summary, and questions answered from the video itself. | Kimi K2.6 by default, with GLM and DeepSeek as backups; ICP-filed; web app plus WeChat mini-program, iOS and Android clients |
-| [**Pramana**](https://github.com/yy5652-hash/pramana) · [**try it**](https://pramana.yingzhilu.cn) · [film](https://youtu.be/63be_42pV3k) | A study companion that answers only from your course and cites the page, the slide or the second. | RAGAS faithfulness 0.96, context recall 1.00; 14 of 14 off-course questions declined |
-| [**Takeable**](https://github.com/yy5652-hash/takeable) · [**try it**](https://takeable.yingzhilu.cn/?lang=en) · [film](https://youtu.be/2Od-VNBFFWQ) | Which NYU online or blended undergraduate courses can you take from where you'll be? | Every verdict comes with its reasons; credit rules are encoded with their source and the date checked |
+**Private by design.** These run in your browser; nothing is uploaded.
 
-#### Research notes: quantum information and combinatorics
+- [FixOdds](https://yy5652-hash.github.io/fixodds/): the odds a repair will work, from 400,000+ recorded repair attempts
+- [Bibproof](https://yy5652-hash.github.io/bibproof/): catches invented references and DOI mix-ups, and shows the evidence (it looks references up in public indexes)
+- [Unflatten](https://yy5652-hash.github.io/unflatten/): turns printed worksheet scans into pages a screen reader can read and a keyboard can fill in
+- [Second Look](https://yy5652-hash.github.io/second-look/): a second opinion on a suspicious message, offline
+- [Cleanstream](https://yy5652-hash.github.io/cleanstream/): which bin, by your city's rules, with the official source
 
-**These notes have not been peer reviewed.** AI tools were used for drafting proofs, numerics,
-literature search and checking.
+<br>
 
-| Work | What it shows | Status and limits |
-|---|---|---|
-| [**Open research notes 2026**](https://github.com/yy5652-hash/open-research-notes-2026) | 27 notes on problems in quantum information and combinatorics, each with the scripts, certificates and logs needed to check it. | Each note separates what is proved, what reproduces earlier work (with credit) and what is still open. Several are partial results. |
+### Competitions and hackathons
 
-#### Agents
+- [Floorwalker](https://github.com/yy5652-hash/floorwalker): checks every refund an AI agent makes on PayPal against PayPal's records and your rules · *PayPal AI Hackathon*
+- [Receipts](https://github.com/yy5652-hash/receipts): does the cited source really say that? · *Nebius × NVIDIA Global AI Hackathon*
+- [Kilowhy](https://github.com/yy5652-hash/kilowhy): why your electricity bill changed, with a query behind every figure · *Open Agent Hackathon 2026*
+- [ShelfCast](https://github.com/yy5652-hash/shelfcast): demand forecasts turned into orders, on AMD MI300X · *AMD Developer Hackathon*
+- [Citation RAG on ROCm](https://github.com/yy5652-hash/citation-rag-rocm): offline question answering with exact citations · *AMD AI League*
+- [ChipQC Guardian](https://github.com/yy5652-hash/chipqc-guardian-ai4s): a quality gate for organ-on-a-chip microscopy, AUROC 0.880 on unseen days · *AI4S Open Innovation*
+- [Saat](https://github.com/yy5652-hash/saat): hourly clean-energy certificates on a testnet · *IEEE ClimateChain Hackathon 2026*
+- [Relay Home](https://github.com/yy5652-hash/relay-home): a household agent that asks before it acts, with a self-hosted MCP server
+- [House Programme](https://github.com/yy5652-hash/house-programme): a month of venue events from Qloo's taste graph · *Qloo Agentic Hackathon*
+- [Nightwatch Foundry](https://github.com/yy5652-hash/nightwatch-foundry): four coding agents, four stages passed an independent verifier · *Dark Factory Hackathon*
+- [GreenLane](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43061395/showcase): an AI release lane that runs only the CI jobs a change needs and repairs failed pipelines · *GitLab AI Hackathon*
+- [Foldlings](https://yy5652-hash.github.io/foldlings/): hand-tracked origami puzzles in mixed reality, for Meta Quest
+- [Dutch Book Bench](https://www.kaggle.com/benchmarks/yy5652/dutch-book-bench) ([write-up](https://dev.to/yy5652hash/i-tried-to-dutch-book-13-llm-forecasters-asked-one-question-at-a-time-every-one-of-them-paid-out-1flm)): can a bookie make a sure profit against an LLM forecaster?
 
-| Project | What it does | Evidence |
-|---|---|---|
-| [**Floorwalker**](https://github.com/yy5652-hash/floorwalker) · [**try it**](https://floorwalker.yingzhilu.cn) · [film](https://youtu.be/DY76mtW6ju0) | Checks every refund or payout an AI agent makes on PayPal (sandbox) against PayPal's records and your rules. | [FloorwalkerBench](https://github.com/yy5652-hash/floorwalker/blob/HEAD/bench/all-RESULTS.md): 198 cases, four guards |
-| [**Relay Home**](https://github.com/yy5652-hash/relay-home) · [film](https://youtu.be/EhCnOVfZsgE) | A household agent that replans an evening and asks before it acts. | Self-hosted MCP server (Streamable HTTP), MCP Apps, voice; [PR to the MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk/pull/2999) |
-| [**GreenLane**](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43061395/showcase) · [live board](https://greenlane.yingzhilu.cn/lane) | An AI release lane for GitLab: runs only the CI jobs a change needs, and repairs failed pipelines. | A docs change runs 2 of 11 jobs; a failed pipeline fixed in 111 s with nobody asking |
+Also: Kaggle competitions, ARC Prize, and red-teaming at Hack Apertus 2026.
 
-#### Data, science and evaluation
+<br>
 
-| Project | What it does | Evidence |
-|---|---|---|
-| [**Penumbra**](https://github.com/yy5652-hash/penumbra) · [**try it**](https://yy5652-hash.github.io/penumbra/) | Calibrated solar forecasts: a grid model scored in public beside Belgium's grid operator, and a planner for your own panels. | Grid model: 10.8% lower pinball loss than Elia's own forecast over 359 held-out days; the repository has a script that recomputes it |
-| [**Syllabus → Term**](https://github.com/yy5652-hash/syllabus-term) · [**try it**](https://pramana.yingzhilu.cn/term/) · [film](https://youtu.be/hDIkXo_nOuA) | Reads a syllabus on your device and sends a section to the cloud only when it fails a check. | 43 public syllabi: 82% of grading tables exactly right with 5.9% of the text sent; cloud only: 78% and 23% |
-| [**ChipQC Guardian**](https://github.com/yy5652-hash/chipqc-guardian-ai4s) · [in-browser demo](https://yy5652-hash.github.io/chipqc-guardian-ai4s/) | An auditable quality gate for organ-on-a-chip microscopy. | AUROC 0.880 on imaging days the model never saw |
-| [**Dutch Book Bench**](https://dev.to/yy5652hash/i-tried-to-dutch-book-13-llm-forecasters-asked-one-question-at-a-time-every-one-of-them-paid-out-1flm) · [Kaggle benchmark](https://www.kaggle.com/benchmarks/yy5652/dutch-book-bench) | Can a bookie lock in a risk-free profit against an LLM forecaster? | 26 models: 95–100% coherent when asked a whole question family at once, 49–89% when asked one statement per call |
+### Open-source contributions
 
-#### Private by design: browser tools
-
-Each processes your input in the browser, except Bibproof, which looks references up in public indexes.
-
-- [**FixOdds**](https://github.com/yy5652-hash/fixodds) · [try it](https://yy5652-hash.github.io/fixodds/): the odds that a repair will work, from 403,558 recorded repair attempts
-- [**Bibproof**](https://github.com/yy5652-hash/bibproof) · [try it](https://yy5652-hash.github.io/bibproof/) · [film](https://youtu.be/ZbPiW93HFWw): checks for invented references and DOI mix-ups, and shows the evidence
-- [**Unflatten**](https://github.com/yy5652-hash/unflatten) · [try it](https://yy5652-hash.github.io/unflatten/): turns clear, printed worksheet scans into pages students can read and answer by keyboard
-- [**Second Look**](https://github.com/yy5652-hash/second-look) · [try it](https://yy5652-hash.github.io/second-look/): a second opinion on a suspicious message; text checks work offline
-- [**Cleanstream**](https://github.com/yy5652-hash/cleanstream) · [try it](https://yy5652-hash.github.io/cleanstream/): which bin, by your city's rules, with a link to the official source
-
-<details>
-<summary><b>More projects</b></summary>
-
-- [**Receipts**](https://github.com/yy5652-hash/receipts) · [film](https://youtu.be/oB10mc6nSxQ): checks whether the sources cited in an AI-written report say what it claims
-- [**Kilowhy**](https://github.com/yy5652-hash/kilowhy) · [try it](https://yy5652-hash.github.io/kilowhy/) · [film](https://youtu.be/_sTPlIU6pKM): explains why a small business's electricity bill changed, with a query behind every figure
-- [**Foldlings**](https://github.com/yy5652-hash/foldlings) · [play on Quest 3](https://yy5652-hash.github.io/foldlings/): hand-tracked origami puzzles in mixed reality
-- [**Saat**](https://github.com/yy5652-hash/saat) · [try it](https://yy5652-hash.github.io/saat/) · [film](https://youtu.be/QY4rjnAfnn0): hourly clean-energy certificates on the Sepolia testnet
-- [**ShelfCast**](https://github.com/yy5652-hash/shelfcast) · [try it](https://yy5652-hash.github.io/shelfcast/): demand forecasts turned into restocking decisions; the README also reports where the model adds nothing
-- [**House Programme**](https://github.com/yy5652-hash/house-programme) · [live demo](https://house-programme.onrender.com/?example=lisbon): a month of venue events planned from Qloo's taste graph
-- [**Nightwatch Foundry**](https://github.com/yy5652-hash/nightwatch-foundry): four coding agents; 4 of 4 stages accepted by an independent verifier agent in 10 h 39 min
-- [**ChipQC RAG on ROCm**](https://github.com/yy5652-hash/chipqc-guardian-amd-league): offline question answering with exact citations, for the AMD AI League
-- [**chen200-lean**](https://github.com/yy5652-hash/chen200-lean): a Lean 4 formalization exercise around Chen's theorem, under GRH; builds on earlier work by Li and Shen, not peer reviewed
-- **AlpineProbe** (code public from 1 Dec 2026): a red-teaming harness for Apertus 70B; 7,532 prompts, and every finding comes with a tested mitigation
-
-</details>
+- [modelcontextprotocol/typescript-sdk#2999](https://github.com/modelcontextprotocol/typescript-sdk/pull/2999): documentation for the decline branch of `input_required`
