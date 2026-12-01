@@ -51,13 +51,13 @@ Papers with the code, certificates and checks needed to verify them. **None of t
 
 ### Products
 
-| [映知录](https://yingzhilu.cn): one link in, one video understood | [Pramana](https://pramana.yingzhilu.cn): answers only from your course |
+| [映知录](https://yingzhilu.cn): one link in, one video understood | [Pramana](https://pramana.yingzhilu.cn): every sentence cites its source |
 |---|---|
 | <a href="https://yingzhilu.cn/s/cFQ9Ak69fOD1WyqDgdtKbxkPv-_fT7eC"><img src="assets/yingzhilu-note.jpg" alt="A 映知录 note with chapters and timestamps"></a> | <a href="https://pramana.yingzhilu.cn"><img src="assets/pramana-chat.jpg" alt="Pramana answering with page citations"></a> |
 
-- **[Takeable](https://takeable.yingzhilu.cn/?lang=en)** ([code](https://github.com/yy5652-hash/takeable) · [film](https://youtu.be/2Od-VNBFFWQ)): which NYU online or blended courses you can actually take from where you will be, with the reasons and the credit rules behind each verdict
+- **[Takeable](https://takeable.yingzhilu.cn/?lang=en)** ([code](https://github.com/yy5652-hash/takeable) · [film](https://youtu.be/2Od-VNBFFWQ)): your AI course advisor for NYU. It reviews your degree requirements, syllabi and professor ratings, then builds a weekly timetable in one click; free for everyone
 - **[映知录 Yingzhilu](https://yingzhilu.cn)** ([about](https://github.com/yy5652-hash/yingzhilu)): paste a Bilibili or YouTube link, get chapters, a timestamped summary and answers from the video itself; web, WeChat mini-program, iOS and Android
-- **[Pramana](https://pramana.yingzhilu.cn)** ([code](https://github.com/yy5652-hash/pramana) · [film](https://youtu.be/63be_42pV3k)): a study companion that cites the page, slide or second; RAGAS faithfulness 0.96, and it declined 14 of 14 off-course questions
+- **[Pramana](https://pramana.yingzhilu.cn)** ([code](https://github.com/yy5652-hash/pramana) · [film](https://youtu.be/63be_42pV3k)): understand your course materials: every sentence cites its source down to the page, with explainer videos, practice and mock exams; for AP, IB and A-Level candidates and university students
 - **[Penumbra](https://yy5652-hash.github.io/penumbra/)** ([code](https://github.com/yy5652-hash/penumbra)): calibrated day-ahead solar forecasts, scored in public next to Belgium's grid operator
 - **[Syllabus → Term](https://pramana.yingzhilu.cn/term/)** ([code](https://github.com/yy5652-hash/syllabus-term)): reads a syllabus on your device and asks the cloud only when a check fails
 
