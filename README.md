@@ -7,13 +7,13 @@ AI tools (Claude Code, Codex, Kimi and others) do much of the engineering and he
 
 在纽约大学 Stern 读商业与政治经济。研究量子信息和数学里的开放问题，也做能直接用的 AI 产品。
 
-[Portfolio](https://yingzhilu.cn/portfolio/) · [ORCID](https://orcid.org/0009-0001-9192-1416)
+[Portfolio](https://yingzhilu.cn/portfolio/) · [Papers on Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Yu%2C%20Yi%22%20AND%20metadata.creators.affiliations.name%3A%22New%20York%20University%22&f=access_status%3Aopen&sort=newest) · [ORCID](https://orcid.org/0009-0001-9192-1416)
 
 <br>
 
 ### Research
 
-Papers with the code, certificates and checks needed to verify them. **None of this has been peer reviewed yet**; every README says what is proved and what is not.
+Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Yu%2C%20Yi%22%20AND%20metadata.creators.affiliations.name%3A%22New%20York%20University%22&f=access_status%3Aopen&sort=newest), each with the code, certificates and checks needed to verify it. **None of this has been peer reviewed yet**; every README says what is proved and what is not.
 
 **Quantum information**
 
