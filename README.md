@@ -13,7 +13,7 @@ AI tools (Claude Code, Codex, Kimi and others) do much of the engineering and he
 
 ### Research
 
-Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Yu%2C%20Yi%22%20AND%20metadata.creators.affiliations.name%3A%22New%20York%20University%22&f=access_status%3Aopen&sort=newest), each with the code, certificates and checks needed to verify it. **None of this has been peer reviewed yet**; every README says what is proved and what is not.
+Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Yu%2C%20Yi%22%20AND%20metadata.creators.affiliations.name%3A%22New%20York%20University%22&f=access_status%3Aopen&sort=newest), each with the code, certificates and checks needed to verify it. Every README says what is proved and what is not.
 
 **Quantum information**
 
@@ -32,13 +32,14 @@ Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.n
 **Number theory**
 
 - [Chen's 1+2](https://github.com/yy5652-hash/chen-1plus2-grh): a proof for every even N ≥ 4 using the announced Lean proof of GRH, and a proof for log N ≥ 200 under GRH
-- [chen200-lean](https://github.com/yy5652-hash/chen200-lean): Lean 4 proof that every even N with log N ≥ 200 is a prime plus a prime or a product of two distinct primes (uses the published Lean proof of GRH)
+- [chen200-lean](https://github.com/yy5652-hash/chen200-lean): Lean 4 proof that every even N with log N ≥ 200 is a prime plus a prime or a product of two distinct primes (uses the published Lean proof of GRH; rebuilt from source on 5 December 2026 with only the three standard axioms)
 - [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes, and Chen primes for every even shift
 - [Small quadratic residues under GRH](https://github.com/yy5652-hash/small-quadratic-residues-grh): small prime quadratic residues and non-residues, with programs and certificates
 
 **Geometry**
 
-- [Minimal hypersurfaces of the five-sphere](https://github.com/yy5652-hash/minimal-hypersurfaces-s5) with constant scalar curvature, and a [uniform gap S > 200n/123](https://github.com/yy5652-hash/uniform-gap-minimal-hypersurfaces) for complete minimal hypersurfaces of spheres; with certificates and checkers
+- **[Chern's conjecture in dimension four](https://github.com/yy5652-hash/chern-conjecture-dimension-four)**: every closed minimal hypersurface of S⁵ with constant S is isoparametric; a proof that can be checked by hand, exact certificates as final confirmation, and the case S > 4 confirmed in Lean 4 ([Zenodo](https://doi.org/10.5281/zenodo.24865343))
+- [Minimal hypersurfaces of the five-sphere](https://github.com/yy5652-hash/minimal-hypersurfaces-s5) with constant scalar curvature, and a [uniform gap](https://github.com/yy5652-hash/uniform-gap-minimal-hypersurfaces) for complete minimal hypersurfaces of spheres (S > 8n/5, improved to S > 200n/123 and S > 500n/307); with certificates and checkers
 
 <br>
 
