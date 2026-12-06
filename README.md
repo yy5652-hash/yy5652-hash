@@ -26,14 +26,14 @@ Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.n
 - [Stabilizer alignment on two qubits](https://github.com/yy5652-hash/stabilizer-alignment-two-qubits): two-qubit stabilizer alignment and additivity of boundary Rényi magic
 - [Husimi majorisation for SU(3) and SO(n)](https://github.com/yy5652-hash/husimi-majorisation-su3-son): Lieb–Solovej majorisation for the SU(3) adjoint and SO(n) vector representations
 - [RGB4 triangle-local interval](https://github.com/yy5652-hash/rgb4-triangle-local-interval): an exactly verified triangle-local model inside the conjectured nonlocal range
-- [Replica transfer spectrum](https://github.com/yy5652-hash/replica-transfer-spectrum): second and third eigenvalues for sequentially generated random tensor networks
+- [Replica transfer spectrum](https://github.com/yy5652-hash/replica-transfer-spectrum): proof of Conjecture 1 of Haag, Baccari and Styliaris (PRX Quantum 2023) for all replica numbers, and the third eigenvalue of the replica transfer matrix of random MPS ([Zenodo](https://doi.org/10.5281/zenodo.24891942))
 - [MPS projectors at every support size](https://github.com/yy5652-hash/mps-projectors-all-k) and [weak filters for PEPS](https://github.com/yy5652-hash/peps-weak-filter-gaussian-approximation): local approximation of injective tensor-network projectors
 
 **Number theory**
 
 - [Chen's 1+2](https://github.com/yy5652-hash/chen-1plus2-grh): a proof for every even N ≥ 4 using the announced Lean proof of GRH, and a proof for log N ≥ 200 under GRH
 - [chen200-lean](https://github.com/yy5652-hash/chen200-lean): Lean 4 proof that every even N with log N ≥ 200 is a prime plus a prime or a product of two distinct primes (uses the published Lean proof of GRH; rebuilt from source on 5 December 2026 with only the three standard axioms)
-- [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes, and Chen primes for every even shift
+- [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes; Chen primes in (n − n^0.99, n] for every n ≥ 2 and in (n, 1.01n] for every n ≥ 5584, uniform in the even shift ([Zenodo](https://doi.org/10.5281/zenodo.24898837))
 - [Small quadratic residues under GRH](https://github.com/yy5652-hash/small-quadratic-residues-grh): small prime quadratic residues and non-residues, with programs and certificates
 
 **Geometry**
