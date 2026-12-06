@@ -33,7 +33,7 @@ Papers on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.n
 
 - [Chen's 1+2](https://github.com/yy5652-hash/chen-1plus2-grh): a proof for every even N ≥ 4 using the announced Lean proof of GRH, and a proof for log N ≥ 200 under GRH
 - [chen200-lean](https://github.com/yy5652-hash/chen200-lean): Lean 4 proof that every even N with log N ≥ 200 is a prime plus a prime or a product of two distinct primes (uses the published Lean proof of GRH; rebuilt from source on 5 December 2026 with only the three standard axioms)
-- [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes; Chen primes in (n − n^0.99, n] for every n ≥ 2 and in (n, 1.01n] for every n ≥ 5584, uniform in the even shift ([Zenodo](https://doi.org/10.5281/zenodo.24898837))
+- [Chen primes under GRH](https://github.com/yy5652-hash/chen-primes-grh) and [in short intervals](https://github.com/yy5652-hash/chen-primes-shifts-grh): a Bertrand postulate for Chen primes; Chen primes in (n − n^0.985, n] for every n ≥ 2 ([Zenodo](https://doi.org/10.5281/zenodo.24901010)) and in (n, 1.01n] for every n ≥ 5584, uniform in the even shift ([Zenodo](https://doi.org/10.5281/zenodo.24898837))
 - **[Chen primes without GRH](https://github.com/yy5652-hash/chen-primes-unconditional)**: unconditionally, every (n, 2n] with n ≥ exp(exp(31.2)) and every (n, 1.01n] with n ≥ exp(exp(32.8)) contains a Chen prime ([Zenodo](https://doi.org/10.5281/zenodo.24900191))
 - [Small quadratic residues under GRH](https://github.com/yy5652-hash/small-quadratic-residues-grh): small prime quadratic residues and non-residues, with programs and certificates
 
